@@ -7,7 +7,7 @@
 - US4 ([#7](https://github.com/renney-11/repo-finder/issues/7)): As a user, I want to filter repositories by programming language, so that I can focus on relevant technologies.
 
 **• FR3:  The system shall be testable and maintainable.**
-- US5 ([#+](https://github.com/renney-11/repo-finder/issues/9)): As a developer, I want Storybook integration, so that I can develop and test components in isolation.
+- US5 ([#9](https://github.com/renney-11/repo-finder/issues/9)): As a developer, I want Storybook integration, so that I can develop and test components in isolation.
 - US6 (#8): As a developer, I want unit tests for components, so that I can ensure functionality works as expected.
 - US7 (#9): As a developer, I want automated build verification, so that broken code doesn't reach production. [optional]
 
