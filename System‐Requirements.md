@@ -1,6 +1,6 @@
 **• FR1: The system shall allow users to search for GitHub users and display their repositories.**
 - US1 ([#1](https://github.com/renney-11/repo-finder/issues/1)): As a user, I want to enter a GitHub username and see their repositories listed, so that I can browse their projects.
-- US2 (#2): As a user, I want to see key repository details (name, description, language), so that I can quickly assess each project.
+- US2 ([#2](https://github.com/renney-11/repo-finder/issues/2)): As a user, I want to see key repository details (name, description, language), so that I can quickly assess each project.
 
 **• FR2: The system shall allow filtering repositories.**
 - US3 (#3): As a user, I want to filter repositories by name, so that I can find specific projects quickly.
