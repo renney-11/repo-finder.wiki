@@ -3,7 +3,7 @@
 - US2 ([#2](https://github.com/renney-11/repo-finder/issues/2)): As a user, I want to see key repository details (name, description, language), so that I can quickly assess each project.
 
 **• FR2: The system shall allow filtering repositories.**
-- US3 (#3): As a user, I want to filter repositories by name, so that I can find specific projects quickly.
+- US3 ([#5](https://github.com/renney-11/repo-finder/issues/5)): As a user, I want to filter repositories by name, so that I can find specific projects quickly.
 - US4 (#4): As a user, I want to filter repositories by programming language, so that I can focus on relevant technologies.
 
 **• FR3:  The system shall be testable and maintainable.**
