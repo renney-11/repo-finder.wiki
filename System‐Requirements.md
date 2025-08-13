@@ -9,7 +9,7 @@
 **• FR3:  The system shall be testable and maintainable.**
 - US5 ([#9](https://github.com/renney-11/repo-finder/issues/9)): As a developer, I want Storybook integration, so that I can develop and test components in isolation.
 - US6 ([#11](https://github.com/renney-11/repo-finder/issues/11)): As a developer, I want unit tests for components, so that I can ensure functionality works as expected.
-- US7 (#9): As a developer, I want automated build verification, so that broken code doesn't reach production. [optional]
+- US7 ([#13](https://github.com/renney-11/repo-finder/issues/13)): As a developer, I want automated build verification, so that broken code doesn't reach production. [optional]
 
 **• FR4: The system shall be deployable to production.**
 - US10 (#10): As a user, I want to access the application online, so that I don't need to set it up locally.
